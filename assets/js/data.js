@@ -108,8 +108,10 @@ window.GROUP = {
     ["Mariana Toscani", 2018],
     ["Tomás Bazzano", 2021],
     ["Martín Mendivil", 2021],
+    ["Federico Winkel", 2021],
     ["Mariano Apicella", 2022],
     ["Agustín Rombolá", 2022],
+    ["Fernando del Río", 2022],
     ["Manuel Mollerach", 2024],
     ["Zoe Zaidan", 2025],
     ["Martina Ruano", 2026]
