@@ -58,7 +58,7 @@ window.GROUP = {
         { name: "Abril Sarlo",   photo: "sarlo.jpg" },
         { name: "Lara Sakamoto", photo: "" },
         { name: "Uriel Wu",      photo: "" },
-        { name: "Guido Iacoppo", photo: "" }
+        { name: "Guido Filippo Geloso", photo: "" }
       ]
     }
   ],
