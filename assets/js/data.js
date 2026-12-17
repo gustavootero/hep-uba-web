@@ -59,6 +59,7 @@ window.GROUP = {
         { name: "Lara Sakamoto", photo: "" },
         { name: "Uriel Wu",      photo: "" },
         { name: "Guido Filippo Geloso", photo: "" }
+        { name: "Felicitas Blacksley", photo: "" }
       ]
     }
   ],
